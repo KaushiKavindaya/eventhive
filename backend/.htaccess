@@ -1,0 +1,20 @@
+# backend/.htaccess
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /eventhive/backend/
+
+    # Handle Preflight CORS (OPTIONS) requests
+    RewriteCond %{REQUEST_METHOD} OPTIONS
+    RewriteRule ^(.*)$ $1 [L]
+
+    # Allow direct access to files that exist
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+
+    RewriteRule ^api/register$ api/register.php [QSA,L]
+    RewriteRule ^api/login$ api/login.php [QSA,L]
+
+    # Route requests like /api/events/1 to api/events.php?id=$1
+    RewriteRule ^api/events/(\d+)$ api/events.php?id=$1 [QSA,L]
+    RewriteRule ^api/events$ api/events.php [QSA,L]
+</IfModule>

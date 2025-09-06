@@ -1,0 +1,38 @@
+# Frontend (React / Node.js)
+# ==========================
+# Dependencies
+frontend/node_modules/
+
+# Build folder
+frontend/build/
+
+# Log files
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Environment variables
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+
+# Backend (PHP / Composer)
+# ==========================
+# Composer dependencies
+backend/vendor/
+
+# User-uploaded files (if you create an 'uploads' folder later)
+backend/uploads/
+
+# Environment variables
+backend/.env
+
+
+# System / IDE files
+# ==========================
+.DS_Store
+.vscode/
+.idea/
